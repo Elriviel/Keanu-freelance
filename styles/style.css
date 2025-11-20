@@ -8,7 +8,7 @@
   display: flex;
   justify-content: space-between;
   margin-left: 168px;
-  padding-top: 40px;
+  padding-top: 36px;
   margin-bottom: 88px;
   align-items: center;
 }
@@ -98,7 +98,7 @@
   background-color: #141f35;
   width: 1280px;
   padding-bottom: 88px;
-  padding-top: 88px;
+  padding-top: 82px;
 }
 
 .features-title {
@@ -126,7 +126,7 @@
 .features-block-card-logo {
   width: 52px;
   height: 52px;
-  margin-bottom: 20px;
+  margin-bottom: 17px;
 }
 .features-block-card-about {
   display: flex;
@@ -307,7 +307,7 @@
 .footer {
   width: 944px;
   margin-left: 169px;
-  padding-top: 88px;
+  padding-top: 80px;
   padding-bottom: 88px;
 }
 
@@ -338,10 +338,11 @@
 }
 
 .form-inputs-title {
+  width: 400px;
   font-family: "Roboto", sans-serif;
   font-weight: 700;
   text-align: center;
-  font-size: 17px;
+  font-size: 18px;
   line-height: 28px;
 }
 .inputs-users {
@@ -432,6 +433,7 @@
 }
 
 .contact-title {
+  width: 144px;
   color: #fff;
   margin-bottom: 16px;
   font-family: "Roboto", sans-serif;
@@ -440,6 +442,7 @@
 }
 
 .contact-text {
+  width: 144px;
   color: #fff;
   font-family: "Roboto", sans-serif;
   font-weight: 400;
