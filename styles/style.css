@@ -1,0 +1,470 @@
+.background-color {
+  background-color: #1b2944;
+  width: 1280px;
+}
+
+.header-nav {
+  width: 944px;
+  display: flex;
+  justify-content: space-between;
+  margin-left: 168px;
+  padding-top: 40px;
+  margin-bottom: 88px;
+  align-items: center;
+}
+
+.logo-dis {
+  width: 100px;
+  height: 28px;
+}
+
+.logo-card {
+  display: flex;
+  gap: 16px;
+}
+
+.logo-nav {
+  width: 20px;
+  height: 20px;
+}
+.Keanu {
+  width: 944px;
+  display: flex;
+  margin-left: 168px;
+  margin-bottom: 88px;
+}
+
+.Keanu-card {
+  width: 464px;
+  margin-top: 36.5px;
+  margin-right: 96px;
+}
+.Keanu-card-about {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.card-titles {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.Keanu-card-work {
+  color: #ffbb01;
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+  font-size: 24px;
+}
+
+.Keanu-card-title {
+  color: white;
+  font-family: "Roboto", sans-serif;
+  font-weight: 700;
+  font-size: 50px;
+}
+
+.Keanu-card-text {
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+  color: white;
+  line-height: 28px;
+}
+
+.button {
+  text-transform: uppercase;
+  background-color: #ffbb01;
+  box-shadow: 0px 4px 0px #b68500;
+  border-radius: 6px;
+  min-height: 66px;
+  width: 300px;
+  border: none;
+  font-size: 12px;
+  font-family: "Roboto", sans-serif;
+  font-weight: 700;
+  color: #1b2944;
+  margin-top: 36px;
+}
+.Keanu-foto {
+  object-fit: cover;
+  object-position: center;
+  width: 384px;
+  height: 384px;
+  border-radius: 50%;
+  border: 4px solid #fff;
+}
+.features {
+  background-color: #141f35;
+  width: 1280px;
+  padding-bottom: 88px;
+  padding-top: 88px;
+}
+
+.features-title {
+  font-family: "Roboto", sans-serif;
+  font-weight: 700;
+  font-size: 36px;
+  color: #fff;
+  margin-left: 168px;
+  margin-bottom: 48px;
+}
+
+.features-block {
+  width: 944px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 48px;
+  column-gap: 16px;
+  margin-left: 168px;
+}
+
+.features-block-card {
+  width: 304px;
+}
+
+.features-block-card-logo {
+  width: 52px;
+  height: 52px;
+  margin-bottom: 20px;
+}
+.features-block-card-about {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.features-block-card-title {
+  width: 304px;
+  font-family: "Roboto", sans-serif;
+  font-weight: 700;
+  font-size: 24px;
+  color: #fff;
+}
+
+.features-block-card-text {
+  width: 303px;
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  color: #fff;
+  line-height: 28px;
+}
+.portfolio {
+  width: 944px;
+  margin-left: 168px;
+  margin-top: 88px;
+  margin-bottom: 88px;
+}
+
+.portfolio-title {
+  color: #fff;
+  font-family: "Roboto", sans-serif;
+  font-weight: 700;
+  font-size: 36px;
+  margin-bottom: 48px;
+}
+
+.portfolio-cards {
+  display: flex;
+  gap: 16px;
+}
+
+.portfolio-card {
+  display: flex;
+  flex-direction: column;
+  width: 304px;
+  height: 304px;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  border-radius: 6px;
+}
+
+.portfolio-card-hotel {
+  background-image: linear-gradient(
+    rgba(196, 196, 196, 0),
+    rgba(196, 196, 196, 0),
+    rgba(196, 196, 196, 0.4),
+    rgba(33, 62, 96, 1)
+    ),
+    url("../images/portfolio1.jpg");
+}
+
+.portfolio-card-golf {
+  background-image: linear-gradient(
+    rgba(196, 196, 196, 0),
+    rgba(196, 196, 196, 0),
+    rgba(196, 196, 196, 0.4),
+    rgba(33, 62, 96, 1)
+    ),
+    url("../images/portfolio2.jpg");
+}
+
+.portfolio-card-tamarind {
+  background-image: linear-gradient(
+    rgba(196, 196, 196, 0),
+    rgba(196, 196, 196, 0),
+    rgba(196, 196, 196, 0.4),
+    rgba(33, 62, 96, 1)
+    ),
+    url("../images/portfolio3.jpg");
+}
+.portfolio-text {
+  color: white;
+  font-family: "Roboto", sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  margin-top: auto;
+  margin-left: 32px;
+  line-height: 28px;
+}
+
+.portfolio-card-button {
+  min-height: 36px;
+  width: 120px;
+  color: #fff;
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+  background-color: #ec1f46;
+  border-radius: 6px;
+  box-shadow: 0 2px 0 #ce1c3e;
+  border: none;
+  margin-bottom: 32px;
+  margin-left: 32px;
+  margin-top: 16px;
+  font-size: 12px;
+}
+.gallery {
+  background-color: #141f35;
+  padding-top: 88px;
+  padding-bottom: 88px;
+}
+
+.foto-grid {
+  display: flex;
+  flex-wrap: wrap;
+  width: 944px;
+  margin-left: 168px;
+  gap: 16px;
+  column-gap: 16px;
+}
+.video-card {
+  display: flex;
+  width: 224px;
+  height: 224px;
+  gap: 4px;
+  justify-content: flex-end;
+  background-image: linear-gradient(
+    rgba(0, 0, 0, 0.5) 0%,
+    rgba(0, 0, 0, 0.35) 10%,
+    rgba(0, 0, 0, 0) 20%
+    ),
+    url("../images/gallery06.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  border-radius: 6px;
+}
+.video-card-bridge {
+  display: flex;
+  width: 224px;
+  height: 224px;
+  gap: 4px;
+  justify-content: flex-end;
+  background-image: linear-gradient(
+    rgba(0, 0, 0, 0.5) 0%,
+    rgba(0, 0, 0, 0.35) 10%,
+    rgba(0, 0, 0, 0) 20%
+    ),
+    url("../images/gallery11.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  border-radius: 6px;
+}
+
+.time {
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+  font-size: 12px;
+  color: #fff;
+  margin-top: 8px;
+}
+.play-icon {
+  width: 16px;
+  height: 16px;
+  margin-top: 8px;
+  margin-right: 8px;
+}
+
+.foto {
+  width: 224px;
+  height: 224px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 6px;
+}
+.footer {
+  width: 944px;
+  margin-left: 169px;
+  padding-top: 88px;
+  padding-bottom: 88px;
+}
+
+.flex {
+  display: flex;
+  gap: 96px;
+}
+.footer-title {
+  font-family: "Roboto", sans-serif;
+  font-weight: 700;
+  font-size: 36px;
+  color: #fff;
+  display: inline;
+}
+
+.form {
+  margin-top: 47px;
+  width: 464px;
+  background-color: white;
+  border-radius: 5px;
+  box-shadow: -5px 5px 0 #ffc41d;
+}
+
+.form-inputs {
+  width: 400px;
+  padding-left: 32px;
+  padding-top: 38px;
+}
+
+.form-inputs-title {
+  font-family: "Roboto", sans-serif;
+  font-weight: 700;
+  text-align: center;
+  font-size: 17px;
+  line-height: 28px;
+}
+.inputs-users {
+  width: 400px;
+}
+
+.input-name {
+  align-items: center;
+  display: flex;
+  background-color: #f8f8f8;
+  min-height: 70px;
+  margin-bottom: 16px;
+  margin-top: 32px;
+  border-radius: 5px;
+  box-shadow: inset 0px 3px 10px rgba(199, 199, 199, 0.25);
+}
+
+.name-card {
+  display: flex;
+  gap: 14px;
+  margin-left: 32px;
+}
+.name-logo {
+  width: 16px;
+  height: 18px;
+}
+
+.name {
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  color: #949494;
+}
+
+.input-phone {
+  align-items: center;
+  display: flex;
+  background-color: #f8f8f8;
+  min-height: 70px;
+  margin-bottom: 32px;
+  border-radius: 5px;
+  box-shadow: inset 0px 3px 10px rgba(199, 199, 199, 0.25);
+}
+
+.phone-card {
+  margin-left: 32px;
+  display: flex;
+  gap: 14px;
+}
+
+.phone-logo {
+  width: 16px;
+  height: 18px;
+}
+.phone {
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  color: #949494;
+}
+.form-button {
+  font-family: "Roboto", sans-serif;
+  font-weight: 700;
+  width: 400px;
+  min-height: 66px;
+  background-color: #ffbb01;
+  box-shadow: 0 4px 0 #b68500;
+  border-radius: 6px;
+  border-style: none;
+  text-transform: uppercase;
+  color: #1b2944;
+  font-size: 12px;
+  margin-bottom: 42px;
+}
+
+.contacts-card {
+  width: 384px;
+  margin-top: 47px;
+}
+
+.contacts {
+  width: 384px;
+}
+
+.contact-info {
+  display: flex;
+  justify-content: space-between;
+}
+
+.contact-title {
+  color: #fff;
+  margin-bottom: 16px;
+  font-family: "Roboto", sans-serif;
+  font-weight: 700;
+  font-size: 24px;
+}
+
+.contact-text {
+  color: #fff;
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 28px;
+}
+
+.contact-social-networks {
+  margin-top: 32px;
+}
+
+.social-networks-logo {
+  display: flex;
+  gap: 16px;
+}
+
+.Politcs {
+  margin-top: 236px;
+  color: #949494;
+}
+
+.grey-underline {
+  text-decoration-color: #949494;
+  text-underline-offset: 4px;
+}
+.none-underline{
+  text-decoration: none;
+}
